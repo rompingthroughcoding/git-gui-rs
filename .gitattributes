@@ -1,0 +1,3 @@
+*.rs        whitespace=!indent
+tools/*.ps1 whitespace=!indent
+*.bat       eol=crlf
